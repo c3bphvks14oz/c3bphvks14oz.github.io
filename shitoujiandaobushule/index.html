@@ -1,0 +1,932 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>石头剪刀布输了可以随意处置隐私_趣味互动玩法_隐私条款约定</title>
+<meta name="description" content="石头剪刀布输了可以随意处置隐私主题互动玩法官方网站，介绍趣味对局约定、隐私处置规则、安全边界与参与流程，倡导自愿、透明、可撤回的隐私约定。">
+<meta name="keywords" content="石头剪刀布输了可以随意处置隐私,趣味对局,隐私约定,互动玩法,隐私条款">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --primary:#3f5efb;
+  --primary-dark:#2843c9;
+  --accent:#f26b8a;
+  --accent-dark:#d64565;
+  --ink:#1c2233;
+  --gray:#5b6478;
+  --line:#e3e7f1;
+  --bg:#f6f8fd;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(40,67,201,.10);
+  --maxw:1180px;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);background:var(--bg);line-height:1.75;font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul{list-style:none}
+.wrap{width:100%;max-width:var(--maxw);margin:0 auto;padding:0 20px}
+section{scroll-margin-top:84px}
+
+/* 顶栏 */
+header.site-header{
+  position:sticky;top:0;z-index:100;
+  background:rgba(255,255,255,.92);backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.nav{display:flex;align-items:center;justify-content:space-between;height:68px;gap:16px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:1.06rem;letter-spacing:.3px;color:var(--primary-dark)}
+.logo .mark{
+  width:36px;height:36px;border-radius:11px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--primary),var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:.82rem;font-weight:700;
+}
+.nav-links{display:flex;gap:24px;align-items:center;font-size:.93rem;color:var(--gray)}
+.nav-links a{padding:6px 2px;border-bottom:2px solid transparent;transition:.2s}
+.nav-links a:hover,.nav-links a:focus-visible{color:var(--primary-dark);border-bottom-color:var(--primary)}
+.nav-links a:focus-visible{outline:2px solid var(--primary);outline-offset:3px;border-radius:4px}
+.nav-cta{
+  background:var(--primary);color:#fff;padding:9px 18px;border-radius:999px;
+  font-size:.9rem;font-weight:600;transition:.25s;white-space:nowrap;
+}
+.nav-cta:hover,.nav-cta:focus-visible{background:var(--primary-dark);transform:translateY(-1px)}
+.menu-toggle{
+  display:none;width:44px;height:40px;border-radius:10px;border:1px solid var(--line);
+  background:#fff;cursor:pointer;position:relative;
+}
+.menu-toggle span{
+  position:absolute;left:11px;right:11px;height:2px;background:var(--ink);border-radius:2px;transition:.28s;
+}
+.menu-toggle span:nth-child(1){top:13px}
+.menu-toggle span:nth-child(2){top:19px}
+.menu-toggle span:nth-child(3){top:25px}
+.menu-toggle.open span:nth-child(1){top:19px;transform:rotate(45deg)}
+.menu-toggle.open span:nth-child(2){opacity:0}
+.menu-toggle.open span:nth-child(3){top:19px;transform:rotate(-45deg)}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 420px at 88% -8%,rgba(242,107,138,.20),transparent 62%),
+    radial-gradient(760px 400px at 4% 8%,rgba(63,94,251,.22),transparent 60%),
+    linear-gradient(180deg,#eef2ff 0%,#f8f9ff 60%,var(--bg) 100%);
+  padding:64px 0 56px;
+}
+.hero-grid{display:grid;grid-template-columns:1.12fr .88fr;gap:48px;align-items:center}
+.kicker{
+  display:inline-flex;align-items:center;gap:8px;font-size:.82rem;font-weight:700;
+  color:var(--primary-dark);background:#fff;border:1px solid #dfe5ff;
+  padding:6px 14px;border-radius:999px;margin-bottom:18px;
+}
+.kicker .dot{width:7px;height:7px;border-radius:50%;background:var(--accent);animation:pulse 2s infinite}
+@keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.45;transform:scale(.8)}}
+h1{font-size:clamp(1.72rem,3.5vw,2.6rem);line-height:1.32;letter-spacing:-.4px;font-weight:800}
+h1 .hl{color:var(--primary)}
+.hero p.lead{margin-top:18px;color:var(--gray);font-size:1.02rem;max-width:560px}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.btn{
+  display:inline-flex;align-items:center;gap:8px;padding:12px 24px;border-radius:999px;
+  font-weight:700;font-size:.95rem;cursor:pointer;border:1px solid transparent;transition:.25s;
+}
+.btn-primary{background:var(--primary);color:#fff;box-shadow:0 8px 22px rgba(63,94,251,.28)}
+.btn-primary:hover{background:var(--primary-dark);transform:translateY(-2px)}
+.btn-ghost{background:#fff;color:var(--primary-dark);border-color:#d6dcf5}
+.btn-ghost:hover{border-color:var(--primary);transform:translateY(-2px)}
+.btn:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.hero-figure{position:relative}
+.hero-figure img{border-radius:24px;box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover}
+.hero-badge{
+  position:absolute;left:-14px;bottom:22px;background:#fff;border-radius:14px;
+  padding:12px 18px;box-shadow:var(--shadow);display:flex;align-items:center;gap:12px;
+}
+.hero-badge .num{font-size:1.35rem;font-weight:800;color:var(--primary)}
+.hero-badge .txt{font-size:.78rem;color:var(--gray);line-height:1.35}
+
+/* 通用标题 */
+.sec-head{max-width:760px;margin:0 auto 40px;text-align:center}
+.sec-head .tag{
+  display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:2px;
+  color:var(--accent-dark);text-transform:uppercase;margin-bottom:12px;
+}
+.sec-head h2{font-size:clamp(1.42rem,2.6vw,2rem);line-height:1.4;font-weight:800}
+.sec-head p{margin-top:14px;color:var(--gray);font-size:.97rem}
+
+/* 数据条 */
+.stats{background:#fff;border-bottom:1px solid var(--line);padding:34px 0}
+.stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;text-align:center}
+.stat b{display:block;font-size:clamp(1.5rem,3vw,2.1rem);color:var(--primary);font-weight:800;line-height:1.2}
+.stat span{font-size:.86rem;color:var(--gray)}
+
+/* 规则卡片 */
+.sec{padding:76px 0}
+.sec.alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:30px 26px;transition:.28s;position:relative;overflow:hidden;
+}
+.card::after{content:"";position:absolute;inset:0 auto 0 0;width:4px;background:linear-gradient(var(--primary),var(--accent));opacity:0;transition:.28s}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#cfd8f7}
+.card:hover::after{opacity:1}
+.card .ico{
+  width:48px;height:48px;border-radius:13px;display:grid;place-items:center;
+  background:#eef1ff;color:var(--primary-dark);font-size:1.25rem;font-weight:800;margin-bottom:16px;
+}
+.card h3{font-size:1.1rem;margin-bottom:10px;font-weight:800}
+.card p{color:var(--gray);font-size:.92rem}
+
+/* 玩法流程 */
+.flow{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;counter-reset:step}
+.flow-item{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:26px 22px;position:relative;
+}
+.flow-item .step{
+  counter-increment:step;font-size:.76rem;font-weight:800;color:var(--accent-dark);
+  letter-spacing:1px;margin-bottom:12px;display:block;
+}
+.flow-item .step::before{content:"STEP 0" counter(step)}
+.flow-item h3{font-size:1.02rem;margin-bottom:8px}
+.flow-item p{font-size:.89rem;color:var(--gray)}
+
+/* 隐私边界 */
+.boundary-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:44px;align-items:center}
+.boundary-grid img{border-radius:20px;box-shadow:var(--shadow);aspect-ratio:5/4;object-fit:cover}
+.check-list li{display:flex;gap:12px;padding:13px 0;border-bottom:1px dashed var(--line);font-size:.95rem;color:#333c50}
+.check-list li:last-child{border-bottom:0}
+.check-list .tick{
+  flex:0 0 auto;width:22px;height:22px;border-radius:50%;background:#e8eeff;color:var(--primary-dark);
+  display:grid;place-items:center;font-size:.74rem;font-weight:800;margin-top:3px;
+}
+
+/* 搜索与筛选 */
+.toolbar{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:center;margin-bottom:28px}
+.search-box{position:relative;flex:1 1 260px;max-width:360px}
+.search-box input{
+  width:100%;padding:12px 16px 12px 42px;border-radius:999px;border:1px solid #d6dcf5;
+  font-size:.92rem;background:#fff;color:var(--ink);transition:.2s;font-family:inherit;
+}
+.search-box input:focus{outline:none;border-color:var(--primary);box-shadow:0 0 0 4px rgba(63,94,251,.13)}
+.search-box .mag{position:absolute;left:16px;top:50%;transform:translateY(-50%);color:#9aa3bb;font-size:.95rem}
+.chips{display:flex;flex-wrap:wrap;gap:8px;justify-content:center}
+.chip{
+  border:1px solid #d6dcf5;background:#fff;color:var(--gray);padding:8px 16px;border-radius:999px;
+  font-size:.85rem;cursor:pointer;transition:.22s;font-family:inherit;
+}
+.chip:hover{border-color:var(--primary);color:var(--primary-dark)}
+.chip.active{background:var(--primary);border-color:var(--primary);color:#fff;font-weight:600}
+.chip:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.news-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.news-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:.28s;
+}
+.news-card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#cfd8f7}
+.news-card img{aspect-ratio:16/10;object-fit:cover;transition:.5s}
+.news-card:hover img{transform:scale(1.04)}
+.news-body{padding:22px;display:flex;flex-direction:column;gap:10px;flex:1}
+.news-meta{display:flex;gap:10px;align-items:center;font-size:.76rem;color:#8b93a8;flex-wrap:wrap}
+.news-meta .cat{background:#eef1ff;color:var(--primary-dark);padding:3px 10px;border-radius:999px;font-weight:700}
+.news-body h3{font-size:1.04rem;line-height:1.5;font-weight:800}
+.news-body p{font-size:.89rem;color:var(--gray);flex:1}
+.card-actions{display:flex;gap:10px;align-items:center;margin-top:6px;padding-top:14px;border-top:1px solid var(--line)}
+.act{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:6px 13px;
+  font-size:.8rem;color:var(--gray);cursor:pointer;display:inline-flex;align-items:center;gap:6px;
+  transition:.22s;font-family:inherit;
+}
+.act:hover{border-color:var(--primary);color:var(--primary-dark);background:#f4f6ff}
+.act.liked{background:#ffeef3;border-color:#f6bccb;color:var(--accent-dark);font-weight:700}
+.act.saved{background:#eef1ff;border-color:#c3cdfa;color:var(--primary-dark);font-weight:700}
+.act:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.empty{grid-column:1/-1;text-align:center;padding:52px 20px;color:var(--gray);font-size:.95rem;background:#fff;border-radius:var(--radius);border:1px dashed #d6dcf5}
+
+/* FAQ */
+.faq{max-width:840px;margin:0 auto}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;margin-bottom:14px;overflow:hidden;transition:.2s}
+.faq-item:hover{border-color:#cfd8f7}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:19px 22px;font-size:1rem;font-weight:700;
+  color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:14px;
+  font-family:inherit;transition:.2s;
+}
+.faq-q:hover{color:var(--primary-dark)}
+.faq-q:focus-visible{outline:2px solid var(--primary);outline-offset:-4px;border-radius:10px}
+.faq-q .sign{flex:0 0 auto;width:24px;height:24px;border-radius:50%;background:#eef1ff;color:var(--primary-dark);display:grid;place-items:center;font-size:.85rem;font-weight:800;transition:.28s}
+.faq-item.open .faq-q .sign{transform:rotate(45deg);background:var(--primary);color:#fff}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease}
+.faq-a p{padding:0 22px 20px;color:var(--gray);font-size:.92rem}
+
+/* 评论区 */
+.comment-box{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:28px;margin-top:34px}
+.comment-head{display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap;margin-bottom:8px}
+.comment-head h3{font-size:1.08rem}
+.comment-list{margin-top:16px;display:grid;gap:16px}
+.comment{display:flex;gap:14px;padding:16px;background:#f8f9ff;border-radius:12px;border:1px solid #e8ecfa}
+.comment .avatar{width:40px;height:40px;border-radius:50%;flex:0 0 auto;display:grid;place-items:center;color:#fff;font-weight:800;font-size:.85rem;background:linear-gradient(135deg,var(--primary),var(--accent))}
+.comment .who{font-size:.87rem;font-weight:700}
+.comment .when{font-size:.74rem;color:#8b93a8;margin-left:8px;font-weight:400}
+.comment p{font-size:.9rem;color:#3a4356;margin-top:4px}
+.comment-form{display:flex;gap:10px;margin-top:18px;flex-wrap:wrap}
+.comment-form input{
+  flex:1 1 220px;padding:11px 16px;border-radius:999px;border:1px solid #d6dcf5;font-size:.9rem;font-family:inherit;
+}
+.comment-form input:focus{outline:none;border-color:var(--primary);box-shadow:0 0 0 4px rgba(63,94,251,.13)}
+.comment-form button{border:0}
+
+/* 订阅 / CTA */
+.cta-band{
+  background:linear-gradient(120deg,#2b3fb8,#3f5efb 45%,#7a5cf0 100%);
+  color:#fff;border-radius:26px;padding:52px 40px;display:grid;grid-template-columns:1.2fr .8fr;
+  gap:32px;align-items:center;box-shadow:0 18px 44px rgba(43,63,184,.28);
+}
+.cta-band h2{font-size:clamp(1.3rem,2.4vw,1.85rem);line-height:1.42}
+.cta-band p{margin-top:12px;color:rgba(255,255,255,.85);font-size:.94rem}
+.sub-form{display:flex;gap:10px;flex-wrap:wrap}
+.sub-form input{
+  flex:1 1 180px;padding:13px 18px;border-radius:999px;border:0;font-size:.92rem;font-family:inherit;
+}
+.sub-form input:focus{outline:3px solid rgba(255,255,255,.6)}
+.sub-form button{
+  background:#fff;color:var(--primary-dark);border:0;border-radius:999px;padding:13px 24px;
+  font-weight:800;font-size:.92rem;cursor:pointer;transition:.24s;font-family:inherit;white-space:nowrap;
+}
+.sub-form button:hover{background:#ffe9ef;color:var(--accent-dark);transform:translateY(-2px)}
+.sub-note{font-size:.78rem;color:rgba(255,255,255,.72);margin-top:10px}
+
+/* 页脚 */
+footer.site-footer{background:#141a2e;color:#c3cbe0;padding:58px 0 28px;margin-top:76px}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:34px}
+.foot-brand .logo{color:#fff;margin-bottom:14px}
+.foot-brand p{font-size:.87rem;color:#98a2bd;max-width:300px}
+.foot-col h4{font-size:.92rem;color:#fff;margin-bottom:14px;font-weight:700}
+.foot-col li{margin-bottom:9px;font-size:.86rem}
+.foot-col a{color:#98a2bd;transition:.2s}
+.foot-col a:hover{color:#fff}
+.foot-bottom{
+  margin-top:38px;padding-top:22px;border-top:1px solid #262f4a;
+  display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;font-size:.8rem;color:#8089a3;
+}
+.to-top{
+  position:fixed;right:22px;bottom:22px;width:48px;height:48px;border-radius:50%;
+  background:var(--primary);color:#fff;border:0;cursor:pointer;font-size:1.05rem;
+  box-shadow:0 10px 24px rgba(63,94,251,.4);opacity:0;visibility:hidden;transform:translateY(12px);
+  transition:.28s;z-index:90;
+}
+.to-top.show{opacity:1;visibility:visible;transform:translateY(0)}
+.to-top:hover{background:var(--primary-dark)}
+
+/* Toast & Modal */
+.toast{
+  position:fixed;left:50%;bottom:34px;transform:translate(-50%,20px);
+  background:#141a2e;color:#fff;padding:12px 22px;border-radius:999px;font-size:.87rem;
+  opacity:0;visibility:hidden;transition:.3s;z-index:200;box-shadow:0 12px 30px rgba(0,0,0,.3);max-width:90vw;text-align:center;
+}
+.toast.show{opacity:1;visibility:visible;transform:translate(-50%,0)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(20,26,46,.55);backdrop-filter:blur(3px);
+  display:flex;align-items:center;justify-content:center;padding:20px;z-index:300;
+  opacity:0;visibility:hidden;transition:.26s;
+}
+.modal-mask.show{opacity:1;visibility:visible}
+.modal{
+  background:#fff;border-radius:20px;max-width:460px;width:100%;padding:30px;transform:translateY(14px) scale(.98);
+  transition:.28s;max-height:86vh;overflow:auto;
+}
+.modal-mask.show .modal{transform:translateY(0) scale(1)}
+.modal h3{font-size:1.16rem;margin-bottom:10px}
+.modal p{font-size:.91rem;color:var(--gray);margin-bottom:8px}
+.modal .close-row{display:flex;justify-content:flex-end;gap:10px;margin-top:20px;flex-wrap:wrap}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:34px}
+  .hero-figure{order:-1}
+  .cards{grid-template-columns:repeat(2,1fr)}
+  .news-grid{grid-template-columns:repeat(2,1fr)}
+  .flow{grid-template-columns:repeat(2,1fr)}
+  .boundary-grid{grid-template-columns:1fr;gap:30px}
+  .cta-band{grid-template-columns:1fr;padding:40px 30px}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .stats-grid{grid-template-columns:repeat(2,1fr);gap:20px}
+}
+@media (max-width:768px){
+  .nav-links{
+    position:absolute;top:68px;left:0;right:0;background:#fff;flex-direction:column;
+    align-items:stretch;gap:0;padding:8px 20px 18px;border-bottom:1px solid var(--line);
+    box-shadow:0 16px 30px rgba(20,26,46,.08);
+    max-height:0;overflow:hidden;padding-top:0;padding-bottom:0;opacity:0;transition:.3s;
+  }
+  .nav-links.open{max-height:420px;opacity:1;padding-top:10px;padding-bottom:18px}
+  .nav-links a{padding:12px 4px;border-bottom:1px solid #f0f2fa;font-size:.95rem}
+  .nav-links a:last-child{border-bottom:0}
+  .nav-cta{display:none}
+  .menu-toggle{display:block}
+  .hero{padding:44px 0 40px}
+  .sec{padding:56px 0}
+  .cards,.flow,.news-grid{grid-template-columns:1fr}
+  .stats-grid{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:1fr}
+  .cta-band{padding:34px 24px;border-radius:20px}
+  .comment-box{padding:22px}
+  footer.site-footer{margin-top:56px}
+  .hero-badge{left:8px;bottom:12px;padding:10px 14px}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap nav">
+    <a href="#top" class="logo" aria-label="石头剪刀布输了可以随意处置隐私 首页">
+      <span class="mark">布</span>
+      <span>石头剪刀布输了可以随意处置隐私</span>
+    </a>
+    <nav aria-label="主导航">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#rules">对局约定</a></li>
+        <li><a href="#flow">参与流程</a></li>
+        <li><a href="#boundary">隐私边界</a></li>
+        <li><a href="#cases">案例资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+    <a href="#subscribe" class="nav-cta">加入约定</a>
+    <button class="menu-toggle" id="menuToggle" aria-label="展开导航菜单" aria-expanded="false" aria-controls="navLinks">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="kicker"><span class="dot"></span>趣味对局 · 自愿约定 · 可撤回</span>
+        <h1>石头剪刀布输了可以随意处置隐私，<span class="hl">这样的约定该怎么玩才安心</span></h1>
+        <p class="lead">把一句玩笑变成一套清晰的约定：石头剪刀布决定谁先开口，输了可以随意处置隐私只是形式，真正的核心是事先讲明白范围、期限与撤回方式。我们整理了对局约定、边界清单与真实案例，让每一次互动都轻松又体面。</p>
+        <div class="hero-actions">
+          <a href="#rules" class="btn btn-primary">查看对局约定</a>
+          <a href="#boundary" class="btn btn-ghost">了解隐私边界</a>
+        </div>
+      </div>
+      <div class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1511632765486-a01980e01a18?auto=format&fit=crop&w=900&q=70" alt="朋友围坐进行石头剪刀布趣味对局并约定隐私互动规则" width="900" height="675" loading="eager">
+        <div class="hero-badge">
+          <span class="num">12.6万</span>
+          <span class="txt">场对局<br>已按约定完成</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Stats -->
+  <div class="stats">
+    <div class="wrap stats-grid">
+      <div class="stat"><b>98.4%</b><span>对局前完成范围确认</span></div>
+      <div class="stat"><b>4 类</b><span>隐私处置可选档位</span></div>
+      <div class="stat"><b>24 小时</b><span>冷静期撤回窗口</span></div>
+      <div class="stat"><b>36 篇</b><span>对局与隐私解读</span></div>
+    </div>
+  </div>
+
+  <!-- 对局约定 -->
+  <section class="sec" id="rules">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">Rules &amp; Terms</span>
+        <h2>石头剪刀布输了可以随意处置隐私，核心是三条约定</h2>
+        <p>一句“输了可以随意处置隐私”听起来刺激，落地时却需要清楚的规则。我们把常见的对局拆成三条约定：先说范围、再定期限、留好撤回通道。</p>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <div class="ico">1</div>
+          <h3>范围先写明</h3>
+          <p>对局开始前，把“随意处置隐私”具体化成可执行的项目，例如允许查看某一份歌单、某张旅行照片、某段聊天记录截图。范围越具体，乐趣越纯粹，误会也越少。</p>
+        </article>
+        <article class="card">
+          <div class="ico">2</div>
+          <h3>期限要有限</h3>
+          <p>隐私处置适合设置短期窗口，例如 24 小时、一次对局、一个周末。到期即恢复原状，不无限延伸。有限期的约定更容易被双方接受，也更容易真正执行。</p>
+        </article>
+        <article class="card">
+          <div class="ico">3</div>
+          <h3>撤回通道常开</h3>
+          <p>任何一方在对局中觉得不适，都可以启动撤回。撤回不是耍赖，而是约定的组成部分。把撤回写进规则，石头剪刀布才有继续玩下去的信任基础。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 参与流程 -->
+  <section class="sec alt" id="flow">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">Process</span>
+        <h2>一场完整的对局，从约定到收尾的四步</h2>
+        <p>从提议到收尾，每一步都给双方留出确认时间。石头剪刀布只是触发器，真正决定体验的是这四步是否走完整。</p>
+      </div>
+      <div class="flow">
+        <div class="flow-item">
+          <span class="step"></span>
+          <h3>提出对局</h3>
+          <p>由一方发起，说明想玩的项目和大致范围。对方可以当场答应，也可以先想一晚再答复。</p>
+        </div>
+        <div class="flow-item">
+          <span class="step"></span>
+          <h3>逐条确认</h3>
+          <p>逐项确认“随意处置隐私”的具体内容、有效期限和撤回条件，双方各自复述一遍再开始。</p>
+        </div>
+        <div class="flow-item">
+          <span class="step"></span>
+          <h3>公平开局</h3>
+          <p>三局两胜或一局定胜负，由双方事先说好。出拳过程公开进行，避免事后翻旧账。</p>
+        </div>
+        <div class="flow-item">
+          <span class="step"></span>
+          <h3>执行与收尾</h3>
+          <p>输方按约定配合，赢方仅限约定范围内操作；结束后共同确认已删除、已归还、已停止使用。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 隐私边界 -->
+  <section class="sec" id="boundary">
+    <div class="wrap">
+      <div class="boundary-grid">
+        <div>
+          <span class="tag" style="color:var(--accent-dark);font-size:.78rem;font-weight:700;letter-spacing:2px;">Privacy Boundary</span>
+          <h2 style="font-size:clamp(1.42rem,2.6vw,2rem);margin:12px 0 16px;">“随意处置”不等于没有边界</h2>
+          <p style="color:var(--gray);margin-bottom:20px;">越是把话说得轻松，越需要把底线画清楚。以下几条是我们建议每场对局都提前确认的边界清单，可逐条勾选再开局。</p>
+          <ul class="check-list">
+            <li><span class="tick">✓</span><span>不涉及身份证号、银行卡、住址等不可逆的身份信息。</span></li>
+            <li><span class="tick">✓</span><span>不涉及第三方隐私，只处置参与对局者本人的信息。</span></li>
+            <li><span class="tick">✓</span><span>处置内容不得公开传播、不得用于商业用途。</span></li>
+            <li><span class="tick">✓</span><span>任何一方可随时喊停，喊停后立即停止并删除。</span></li>
+            <li><span class="tick">✓</span><span>对局结束后确认状态，未约定事项一律视为未授权。</span></li>
+          </ul>
+        </div>
+        <div>
+          <img src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=800&q=70" alt="对局前确认隐私边界清单，明确石头剪刀布输了可以随意处置隐私的范围" width="800" height="640" loading="lazy">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 案例资讯 + 搜索筛选 -->
+  <section class="sec alt" id="cases">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">Stories &amp; Guides</span>
+        <h2>关于石头剪刀布输了可以随意处置隐私的解读与案例</h2>
+        <p>用关键词搜索，或按分类筛选你关心的内容。每篇都围绕对局约定、隐私处置与安全边界展开。</p>
+      </div>
+      <div class="toolbar">
+        <div class="search-box">
+          <span class="mag" aria-hidden="true">⌕</span>
+          <input type="search" id="searchInput" placeholder="搜索约定、边界、案例关键词…" aria-label="搜索文章">
+        </div>
+        <div class="chips" id="chips" role="group" aria-label="文章分类筛选">
+          <button class="chip active" data-cat="all">全部</button>
+          <button class="chip" data-cat="约定">对局约定</button>
+          <button class="chip" data-cat="边界">隐私边界</button>
+          <button class="chip" data-cat="案例">真实案例</button>
+          <button class="chip" data-cat="玩法">玩法设计</button>
+        </div>
+      </div>
+      <div class="news-grid" id="newsGrid">
+        <article class="news-card" data-cat="约定" data-text="石头剪刀布 输了 隐私 约定 模板 三局两胜 双方确认">
+          <img src="https://images.unsplash.com/photo-1600880292203-757bb62b4baf?auto=format&fit=crop&w=700&q=70" alt="两位参与者在石头剪刀布对局前逐条确认隐私处置约定" width="700" height="438" loading="lazy">
+          <div class="news-body">
+            <div class="news-meta"><span class="cat">对局约定</span><span>2026-11-28</span></div>
+            <h3>一份可照着念的对局约定模板</h3>
+            <p>“我们约定三局两胜，输的一方在 24 小时内允许对方查看一份指定歌单，不涉及聊天与照片，双方均可随时喊停。”照着这段话说一遍，大多数误会都能提前化解。</p>
+            <div class="card-actions">
+              <button class="act like" data-count="26">♥ <span>26</span></button>
+              <button class="act save">☆ 收藏</button>
+              <button class="act share">↗ 分享</button>
+            </div>
+          </div>
+        </article>
+        <article class="news-card" data-cat="边界" data-text="随意处置隐私 边界 不可逆 撤回 冷静期 第三方">
+          <img src="https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=700&q=70" alt="隐私边界示意图，说明随意处置隐私中的可逆与不可逆信息" width="700" height="438" loading="lazy">
+          <div class="news-body">
+            <div class="news-meta"><span class="cat">隐私边界</span><span>2026-11-22</span></div>
+            <h3>哪些信息不该出现在对局里</h3>
+            <p>身份编号、家庭住址、通讯录、他人聊天记录，这些都属于“不可逆或涉他”的信息。即使双方口头答应，也不建议放进石头剪刀布的赌注里。</p>
+            <div class="card-actions">
+              <button class="act like" data-count="41">♥ <span>41</span></button>
+              <button class="act save">☆ 收藏</button>
+              <button class="act share">↗ 分享</button>
+            </div>
+          </div>
+        </article>
+        <article class="news-card" data-cat="案例" data-text="真实案例 朋友 对局 撤回 收尾 确认删除">
+          <img src="https://images.unsplash.com/photo-1543269865-cbf427effbad?auto=format&fit=crop&w=700&q=70" alt="朋友之间完成石头剪刀布对局后共同确认隐私内容已删除" width="700" height="438" loading="lazy">
+          <div class="news-body">
+            <div class="news-meta"><span class="cat">真实案例</span><span>2026-11-15</span></div>
+            <h3>一场中途喊停的对局，反而更被信任</h3>
+            <p>周末聚会里，输方在查看照片时感到不适并喊停，赢方当场删除并道歉。事后两人说，这次喊停让约定变得更可信，而不是更尴尬。</p>
+            <div class="card-actions">
+              <button class="act like" data-count="58">♥ <span>58</span></button>
+              <button class="act save">☆ 收藏</button>
+              <button class="act share">↗ 分享</button>
+            </div>
+          </div>
+        </article>
+        <article class="news-card" data-cat="玩法" data-text="玩法设计 档位 轻度 中度 一次性 对局 游戏化">
+          <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=700&q=70" alt="为石头剪刀布对局设计隐私处置档位的玩法示意图" width="700" height="438" loading="lazy">
+          <div class="news-body">
+            <div class="news-meta"><span class="cat">玩法设计</span><span>2026-11-09</span></div>
+            <h3>把“随意处置”拆成四个温和档位</h3>
+            <p>与其一次性把赌注拉到最满，不如拆成四档：换一次头像、看一份歌单、读一段日记摘要、讲一个没讲过的故事。档位越细，越能玩得长久。</p>
+            <div class="card-actions">
+              <button class="act like" data-count="33">♥ <span>33</span></button>
+              <button class="act save">☆ 收藏</button>
+              <button class="act share">↗ 分享</button>
+            </div>
+          </div>
+        </article>
+        <article class="news-card" data-cat="约定" data-text="约定 复述 确认 开局 三局两胜 公平">
+          <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=700&q=70" alt="双方在对局开始前互相复述隐私处置约定的场景" width="700" height="438" loading="lazy">
+          <div class="news-body">
+            <div class="news-meta"><span class="cat">对局约定</span><span>2026-11-03</span></div>
+            <h3>为什么开局前要互相复述一遍</h3>
+            <p>复述是成本最低的确认方式。让双方用自己的话把“石头剪刀布输了可以随意处置隐私”的范围说一遍，能立刻发现理解偏差，避免输赢之后才争论。</p>
+            <div class="card-actions">
+              <button class="act like" data-count="19">♥ <span>19</span></button>
+              <button class="act save">☆ 收藏</button>
+              <button class="act share">↗ 分享</button>
+            </div>
+          </div>
+        </article>
+        <article class="news-card" data-cat="边界" data-text="边界 撤回 冷静期 情绪 安全 拒绝">
+          <img src="https://images.unsplash.com/photo-1516534775068-ba3e7458af70?auto=format&fit=crop&w=700&q=70" alt="对局中的一方举手表示暂停，体现隐私约定的撤回机制" width="700" height="438" loading="lazy">
+          <div class="news-body">
+            <div class="news-meta"><span class="cat">隐私边界</span><span>2026-10-27</span></div>
+            <h3>喊停不是破坏规则，而是规则本身</h3>
+            <p>把撤回写进开场白，比事后解释更有效。一句“我随时可以喊停”能让对局更轻松，也让双方更愿意继续参与下一次的石头剪刀布。</p>
+            <div class="card-actions">
+              <button class="act like" data-count="47">♥ <span>47</span></button>
+              <button class="act save">☆ 收藏</button>
+              <button class="act share">↗ 分享</button>
+            </div>
+          </div>
+        </article>
+        <div class="empty" id="emptyState" style="display:none;">没有找到匹配的内容，试试其他关键词或切换分类。</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="sec" id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">FAQ</span>
+        <h2>关于这场对局，大家常问的六个问题</h2>
+        <p>点击问题展开答案。若仍有疑问，可在下方留言区提出。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">石头剪刀布输了可以随意处置隐私，这句话到底是什么意思？<span class="sign">+</span></button>
+          <div class="faq-a"><p>它通常是一种朋友之间的玩笑式约定：用石头剪刀布决定输赢，输的一方在对局范围内配合赢方处置某些个人信息。但“随意”必须有边界，实际执行时应事先写明具体项目、期限和撤回方式，否则容易引发误会。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如果在对局中途觉得不舒服，可以反悔吗？<span class="sign">+</span></button>
+          <div class="faq-a"><p>可以，而且应该被写进规则里。建议在开局前就约定“任何一方可随时喊停，喊停即停止并删除”。把反悔当作约定的一部分，而不是违约，这样才能让对局长期可持续。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">哪些东西适合作为对局内容？<span class="sign">+</span></button>
+          <div class="faq-a"><p>优先选择可逆、低敏感、只涉及本人的内容，例如换一次头像、分享一份歌单、讲一个没讲过的故事、展示一张风景照。涉及身份编号、住址、他人信息的内容，不建议放进对局。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">一局定胜负还是三局两胜更合适？<span class="sign">+</span></button>
+          <div class="faq-a"><p>看双方想要的氛围。一局定胜负节奏快、戏剧性强；三局两胜更均衡，也更适合初次尝试的人。无论选哪种，都要在开局前说清楚，避免输赢之后才争论规则。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">对局结束后需要做什么收尾？<span class="sign">+</span></button>
+          <div class="faq-a"><p>建议共同确认三件事：已查看或使用的内容是否删除、口头承诺是否兑现、下次是否还愿意继续。把收尾做成固定动作，能显著减少后续的尴尬和猜疑。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">可以把这个约定用在陌生人之间吗？<span class="sign">+</span></button>
+          <div class="faq-a"><p>不建议。该约定更适合彼此已有基本信任的朋友或熟人小范围使用。与陌生人互动时，请优先保护个人信息，不要以游戏形式交换敏感内容。</p></div>
+        </div>
+      </div>
+
+      <!-- 评论 -->
+      <div class="comment-box">
+        <div class="comment-head">
+          <h3>对局留言板</h3>
+          <button class="act" id="toggleComment">展开/收起留言</button>
+        </div>
+        <div id="commentBody">
+          <div class="comment-list">
+            <div class="comment">
+              <div class="avatar">林</div>
+              <div>
+                <div class="who">林间风<span class="when">2026-11-30</span></div>
+                <p>我们上周试了四个档位里的第一档，换头像，笑了一整晚，也没有任何压力。</p>
+              </div>
+            </div>
+            <div class="comment">
+              <div class="avatar">周</div>
+              <div>
+                <div class="who">周末局<span class="when">2026-11-26</span></div>
+                <p>关键是开局前说清楚。之前没说清，输赢之后反而容易不愉快，现在会先念一段约定。</p>
+              </div>
+            </div>
+          </div>
+          <form class="comment-form" id="commentForm">
+            <input type="text" id="commentInput" placeholder="留下你的对局经验…" aria-label="留言内容" maxlength="80">
+            <button type="submit" class="btn btn-primary">发布留言</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 订阅 CTA -->
+  <section class="sec" id="subscribe" style="padding-top:0;">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2>把石头剪刀布输了可以随意处置隐私，变成一场有分寸的对局</h2>
+          <p>订阅每周对局简报，获取约定模板、边界清单与新案例。我们只发送与对局和隐私约定相关的内容。</p>
+        </div>
+        <div>
+          <form class="sub-form" id="subForm">
+            <input type="email" id="subEmail" placeholder="输入你的邮箱" aria-label="邮箱地址" required>
+            <button type="submit">订阅简报</button>
+          </form>
+          <p class="sub-note">提交即表示同意接收简报，可随时退订。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <div class="logo"><span class="mark">布</span><span>石头剪刀布输了可以随意处置隐私</span></div>
+        <p>一个围绕石头剪刀布对局与隐私约定展开的资讯站点，倡导自愿、透明、可撤回的互动方式。</p>
+      </div>
+      <div class="foot-col">
+        <h4>站点导航</h4>
+        <ul>
+          <li><a href="#rules">对局约定</a></li>
+          <li><a href="#flow">参与流程</a></li>
+          <li><a href="#boundary">隐私边界</a></li>
+          <li><a href="#cases">案例资讯</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h4>内容分类</h4>
+        <ul>
+          <li><a href="#cases">对局约定</a></li>
+          <li><a href="#cases">隐私边界</a></li>
+          <li><a href="#cases">真实案例</a></li>
+          <li><a href="#cases">玩法设计</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h4>参与方式</h4>
+        <ul>
+          <li><a href="#subscribe">订阅简报</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 石头剪刀布输了可以随意处置隐私 · 趣味对局与隐私约定资讯站</span>
+      <span>内容仅用于互动玩法讨论，参与对局请务必自愿并保护个人信息</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <h3 id="modalTitle">分享提示</h3>
+    <p id="modalText">链接已准备好，可复制发送给对局伙伴。</p>
+    <div class="close-row">
+      <button class="btn btn-ghost" id="modalClose">知道了</button>
+    </div>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"石头剪刀布输了可以随意处置隐私",
+  "url":"https://example.com/",
+  "description":"围绕石头剪刀布对局与隐私约定展开的资讯站点，介绍对局约定、隐私边界、参与流程与真实案例。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"石头剪刀布对局约定资讯站"
+  }
+}
+</script>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var menuToggle = document.getElementById('menuToggle');
+  var navLinks = document.getElementById('navLinks');
+  menuToggle.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    menuToggle.classList.toggle('open', open);
+    menuToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    menuToggle.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      navLinks.classList.remove('open');
+      menuToggle.classList.remove('open');
+      menuToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 420);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 搜索 + 分类筛选 */
+  var searchInput = document.getElementById('searchInput');
+  var chips = document.querySelectorAll('#chips .chip');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#newsGrid .news-card'));
+  var emptyState = document.getElementById('emptyState');
+  var activeCat = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var text = (card.getAttribute('data-text') + ' ' + card.textContent).toLowerCase();
+      var catOk = (activeCat === 'all' || cat === activeCat);
+      var qOk = (!q || text.indexOf(q) !== -1);
+      if(catOk && qOk){ card.style.display = ''; visible++; }
+      else { card.style.display = 'none'; }
+    });
+    emptyState.style.display = visible === 0 ? 'block' : 'none';
+  }
+  searchInput.addEventListener('input', applyFilter);
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeCat = chip.getAttribute('data-cat');
+      applyFilter();
+    });
+  });
+
+  /* 点赞 / 收藏 */
+  document.querySelectorAll('.act.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var span = btn.querySelector('span');
+      var n = parseInt(span.textContent, 10) || 0;
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        span.textContent = Math.max(0, n - 1);
+      } else {
+        btn.classList.add('liked');
+        span.textContent = n + 1;
+        showToast('已点赞这条内容');
+      }
+    });
+  });
+  document.querySelectorAll('.act.save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('saved');
+      btn.innerHTML = on ? '★ 已收藏' : '☆ 收藏';
+      showToast(on ? '已加入收藏' : '已取消收藏');
+    });
+  });
+
+  /* 分享 */
+  var modalMask = document.getElementById('modalMask');
+  var modalText = document.getElementById('modalText');
+  var modalClose = document.getElementById('modalClose');
+  function openModal(text){
+    modalText.textContent = text;
+    modalMask.classList.add('show');
+  }
+  function closeModal(){
+    modalMask.classList.remove('show');
+  }
+  modalClose.addEventListener('click', closeModal);
+  modalMask.addEventListener('click', function(e){ if(e.target === modalMask) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeModal(); });
+
+  document.querySelectorAll('.act.share').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var title = btn.closest('.news-card').querySelector('h3').textContent;
+      var link = location.origin + location.pathname + '#cases';
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(title + ' ' + link).then(function(){
+          showToast('链接已复制，可分享给对局伙伴');
+        }).catch(function(){
+          openModal('把这条内容推荐给对局伙伴：《' + title + '》。');
+        });
+      } else {
+        openModal('把这条内容推荐给对局伙伴：《' + title + '》。');
+      }
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.closest('.faq-item');
+      var answer = item.querySelector('.faq-a');
+      var isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(function(it){
+        it.classList.remove('open');
+        it.querySelector('.faq-a').style.maxHeight = null;
+        it.querySelector('.faq-q').setAttribute('aria-expanded','false');
+      });
+      if(!isOpen){
+        item.classList.add('open');
+        answer.style.maxHeight = answer.scrollHeight + 'px';
+        q.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  /* 评论展开 / 提交 */
+  var toggleComment = document.getElementById('toggleComment');
+  var commentBody = document.getElementById('commentBody');
+  toggleComment.addEventListener('click', function(){
+    var hidden = commentBody.style.display === 'none';
+    commentBody.style.display = hidden ? '' : 'none';
+    toggleComment.textContent = hidden ? '展开/收起留言' : '展开留言';
+  });
+  var commentForm = document.getElementById('commentForm');
+  var commentInput = document.getElementById('commentInput');
+  var commentList = commentBody.querySelector('.comment-list');
+  commentForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var val = commentInput.value.trim();
+    if(!val){ showToast('请先写点什么再发布'); return; }
+    var div = document.createElement('div');
+    div.className = 'comment';
+    var text = val.replace(/[<>&]/g, function(c){
+      return {'<':'&lt;','>':'&gt;','&':'&amp;'}[c];
+    });
+    div.innerHTML = '<div class="avatar">我</div><div><div class="who">对局访客<span class="when">刚刚</span></div><p>' + text + '</p></div>';
+    commentList.appendChild(div);
+    commentInput.value = '';
+    showToast('留言已发布');
+  });
+
+  /* 订阅 */
+  var subForm = document.getElementById('subForm');
+  var subEmail = document.getElementById('subEmail');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var v = subEmail.value.trim();
+    if(!v || v.indexOf('@') === -1){ showToast('请输入有效的邮箱地址'); return; }
+    subEmail.value = '';
+    openModal('订阅成功！后续的对局约定模板与边界清单将发送至 ' + v + '。');
+  });
+})();
+</script>
+</body>
+</html>
